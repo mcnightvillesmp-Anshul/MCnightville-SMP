@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCNightville SMP</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0f172a, #020617);
+      color: #e2e8f0;
+    }
+    header, footer {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #38bdf8;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      margin-top: 30px;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text h1 {
+      font-size: 36px;
+      color: #38bdf8;
+    }
+    .info-box {
+      background: rgba(30,41,59,0.6);
+      padding: 15px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    button, .btn {
+      background: #06b6d4;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <img src="mc-nightville-logo.png" alt="Logo">
+      <div>
+        <h2>MCNightville SMP</h2>
+        <p>Minecraft Survival · Java & Bedrock · Crossplay</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#join">Join</a>
+      <a href="#details">Details</a>
+      <a href="#owners">Team</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Welcome to MCNightville</h1>
+        <p>A friendly Minecraft survival SMP built for crossplay — play on Java or Bedrock, invite friends, build towns, and survive together.</p>
+        <div class="info-box">
+          <strong>Server:</strong> MCnightvilleSMP.aternos.me:46808
+        </div>
+        <a href="#join" class="btn" id="copyBtn">Copy Server</a>
+        <a href="#discord" class="btn" style="background:#4f46e5">Discord</a>
+      </div>
+      <div>
+        <img src="mc-nightville-logo.png" alt="Server Logo" style="max-width:300px; border-radius:15px;">
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Server Details</h2>
+      <ul>
+        <li><b>Java Edition:</b> 1.21.8</li>
+        <li><b>Crossplay:</b> Supported</li>
+        <li><b>Server:</b> MCnightvilleSMP.aternos.me:46808</li>
+        <li><b>Cracked:</b> Supported</li>
+        <li><b>Bedrock:</b> 1.21.71 – 1.21.100</li>
+      </ul>
+    </section>
+
+    <section id="owners">
+      <h2>Team</h2>
+      <p><b>Anshul Yadav</b> — Owner</p>
+      <p><b>Arman Raj</b> — Co-Owner</p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="info-box">Friendly community</div>
+        <div class="info-box">Crossplay (Java + Bedrock)</div>
+        <div class="info-box">Live events & competitions</div>
+        <div class="info-box">Protected towns & claims</div>
+        <div class="info-box">Economy & trading plugins</div>
+        <div class="info-box">Creative build contests</div>
+      </div>
+    </section>
+
+    <section id="join">
+      <h2>How to Join</h2>
+      <ol>
+        <li>Open Minecraft and go to Multiplayer (Java) or Play > Servers (Bedrock).</li>
+        <li>Add server: <b>MCnightvilleSMP.aternos.me:46808</b></li>
+        <li>For Bedrock use version 1.21.71 - 1.21.100 (for crossplay support).</li>
+        <li>Join Discord for updates and support.</li>
+      </ol>
+      <a href="#" class="btn" id="copyBtn2">Copy Server</a>
+      <a href="#discord" class="btn" style="background:#4f46e5">Join Discord</a>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 MCNightville SMP — Built with ❤️
+  </footer>
+
+  <script>
+    // Copy server address to clipboard
+    const serverAddr = 'MCnightvilleSMP.aternos.me:46808';
+    document.getElementById('copyBtn').addEventListener('click', function(e){
+      e.preventDefault();
+      navigator.clipboard.writeText(serverAddr).then(function(){
+        alert('Server copied: ' + serverAddr);
+      });
+    });
+    document.getElementById('copyBtn2').addEventListener('click', function(e){
+      e.preventDefault();
+      navigator.clipboard.writeText(serverAddr).then(function(){
+        alert('Server copied: ' + serverAddr);
+      });
+    });
+  </script>
+</body>
+</html>
